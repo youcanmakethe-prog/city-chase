@@ -1,0 +1,15 @@
+{
+  "name": "시티 체이스",
+  "short_name": "시티 체이스",
+  "description": "경찰을 따돌리는 3D 도주 액션 게임",
+  "start_url": "./play.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070a14",
+  "theme_color": "#070a14",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
